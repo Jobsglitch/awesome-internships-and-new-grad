@@ -1,0 +1,167 @@
+{
+  "repo": "awesome-internships-and-new-grad",
+  "title": "Awesome internships and new-grad jobs with posted pay",
+  "intro": "Internships, co-ops and new-grad roles in software, data, AI, product, design, finance and engineering where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.",
+  "days": 90,
+  "pages_per_query": 3,
+  "params": {
+    "has_salary": true
+  },
+  "queries": [
+    {
+      "employment_type": "INTERNSHIP"
+    },
+    {
+      "q": "intern"
+    },
+    {
+      "q": "internship"
+    },
+    {
+      "q": "co-op"
+    },
+    {
+      "q": "new grad"
+    },
+    {
+      "q": "new graduate"
+    },
+    {
+      "q": "university graduate"
+    },
+    {
+      "q": "early career"
+    },
+    {
+      "q": "entry level"
+    },
+    {
+      "q": "graduate engineer"
+    }
+  ],
+  "title_match": [
+    [
+      "\\b(intern|interns|internship|co-?op|working student|werkstudent|stagiaire|placement student|industrial placement)\\b"
+    ],
+    [
+      "\\b(new grad|new graduate|recent graduate|university grad(uate)?|college grad(uate)?|graduate|early career|entry[- ]level|campus hire|junior)\\b",
+      "\\b(engineer|engineering|developer|programmer|scientist|analyst|designer|researcher|product|quant\\w*|data|software)\\b"
+    ]
+  ],
+  "title_exclude": [
+    "\\b(internal|international)\\b",
+    "\\b(pharmacy|pharmacist|clinical|nurs\\w*|veterinar\\w*|dental|medical assistant|volunteer|leasing|driver|retail|store|cashier|barista|warehouse|caregiver|teacher|tutor|therapist|recruiter|sales)\\b",
+    "\\b(senior|sr\\.?|staff|principal|lead|manager|director|head|technician|worker|inspector)\\b"
+  ],
+  "max_per_company": 4,
+  "max_rows": 250,
+  "min_rows": 25,
+  "method": [
+    "Jobs come straight from employers' own hiring systems (Greenhouse, Lever, Ashby, Workday and others), collected by [JobsGlitch](https://jobsglitch.com).",
+    "A role is listed only when the employer states the pay. Nothing here is estimated.",
+    "A role is listed only if it was still open on the employer's page at the last check. Closed roles drop off at the next daily rebuild.",
+    "Each company gets at most four rows, newest first, so one large employer cannot fill the list.",
+    "Job boards, staffing agencies and other middlemen are left out.",
+    "\"Apply\" goes to the employer's own page. \"Check my fit\" opens the same job on JobsGlitch.",
+    "Locations are read automatically and can be wrong; the employer's page is the authority."
+  ],
+  "yearly_pay_bounds": {
+    "USD": [
+      30000,
+      1500000
+    ],
+    "CAD": [
+      30000,
+      1500000
+    ],
+    "AUD": [
+      30000,
+      1500000
+    ],
+    "EUR": [
+      20000,
+      1000000
+    ],
+    "GBP": [
+      20000,
+      1000000
+    ],
+    "CHF": [
+      30000,
+      1000000
+    ],
+    "INR": [
+      300000,
+      50000000
+    ],
+    "PLN": [
+      40000,
+      2000000
+    ],
+    "CZK": [
+      300000,
+      20000000
+    ],
+    "SEK": [
+      200000,
+      5000000
+    ],
+    "NOK": [
+      200000,
+      5000000
+    ],
+    "DKK": [
+      200000,
+      5000000
+    ]
+  },
+  "company_exclude": [
+    "^jobgether$",
+    "^huzzle$",
+    "^weekday( ai)?$",
+    "^mindrift$",
+    "^aisles & abroad$",
+    "^gotham enterprises",
+    "^bluelight consulting$",
+    "^clients blackbox",
+    "^kruger nearshore",
+    "^hudson manpower$",
+    "^omegahires$",
+    "^right search$",
+    "^ashby jobs$",
+    "^jobs? ",
+    "recruit",
+    "staffing",
+    "manpower",
+    "headhunt",
+    "talent (solutions|partners|acquisition)",
+    "placement",
+    "hires$",
+    "\\bjobs$",
+    "\\bcareers$",
+    "^ewor( gmbh)?$",
+    "^mercier consultancy",
+    "^tsmg$",
+    "^d2b$",
+    "^infuse$",
+    "^leland$",
+    "^taxtalente",
+    "^syms strategic",
+    "^destination$",
+    "^globe life ao$",
+    "^house buyers of america$",
+    "^lilt \\(production\\)$",
+    "^hone health medical roles$",
+    "^meridial$",
+    "^anyone ai$",
+    "^salesdraft",
+    "^apprenticely$",
+    "^ai-powered ",
+    "^global events marketing$",
+    "^tidewater consulting$",
+    "^home genius exteriors$",
+    "^llnl$",
+    "^altamiracorps$",
+    "^clera$"
+  ]
+}
