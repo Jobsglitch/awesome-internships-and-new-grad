@@ -1,7 +1,250 @@
 {
   "list": "awesome-internships-and-new-grad",
-  "generated_at": "2026-12-08T17:08:06+00:00",
+  "generated_at": "2026-12-09T19:23:44+00:00",
   "jobs": [
+    {
+      "id": "6b19a97be47e65238a1d0bd5",
+      "company": "Align Technology",
+      "title": "Customer Payment and Credit Services Intern",
+      "locations": [
+        "EMEA-Poland"
+      ],
+      "countries": [
+        "Poland"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "PLN",
+        "band": "50k-75k",
+        "min": 64800.0,
+        "max": 72000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T19:18:18.412",
+      "last_checked_at": "2026-12-09T19:18:19.651",
+      "apply_url": "https://jobs.aligntech.com/en/postings/5807feea-2492-4b27-80ba-b56b2764adb1",
+      "job_url": "https://jobsglitch.com/jobs/6b19a97be47e65238a1d0bd5",
+      "source": "pinpoint"
+    },
+    {
+      "id": "6b18c640e47e65238ad08930",
+      "company": "NewsBreak",
+      "title": "Data Infra Engineer, New Grad",
+      "locations": [
+        "Mountain View, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 135000,
+        "annual_max": 155000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 135000.0,
+        "max": 155000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T01:43:31.000",
+      "last_checked_at": "2026-12-09T15:31:37.684",
+      "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
+      "job_url": "https://jobsglitch.com/jobs/6b18c640e47e65238ad08930",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b18a89be47e65238ac648d0",
+      "company": "Samsung Research America Internship",
+      "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+      "locations": [
+        "665 Clyde Avenue, Mountain View, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 91520,
+        "annual_max": 131040,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 91520.0,
+        "max": 131040.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T00:32:28.000",
+      "last_checked_at": "2026-12-09T19:02:44.248",
+      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+      "job_url": "https://jobsglitch.com/jobs/6b18a89be47e65238ac648d0",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b194eb2e47e65238afef3b0",
+      "company": "Antler",
+      "title": "Content Creator & Video Producer Intern (Antler CEO Personal Brand)",
+      "locations": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "SGD",
+        "band": "<30k",
+        "min": 4800.0,
+        "max": 5400.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-09T00:00:00.000",
+      "last_checked_at": "2026-12-09T12:50:58.246",
+      "apply_url": "https://antler.applytojob.com/apply/KmhLYer8nj/Content-Creator-Video-Producer-Intern-Antler-CEO-Personal-Brand",
+      "job_url": "https://jobsglitch.com/jobs/6b194eb2e47e65238afef3b0",
+      "source": "jazzhr"
+    },
+    {
+      "id": "6b188f72e47e65238abf0084",
+      "company": "Datalab USA",
+      "title": "Programmer Analyst - Marketing Analytics (entry-level data scientist)",
+      "locations": [
+        "Germantown, MD"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 65000,
+        "annual_max": 75000,
+        "currency": "USD",
+        "band": "50k-75k",
+        "min": 65000.0,
+        "max": 75000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T21:07:41.728",
+      "last_checked_at": "2026-12-09T16:07:58.453",
+      "apply_url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
+      "job_url": "https://jobsglitch.com/jobs/6b188f72e47e65238abf0084",
+      "source": "lever"
+    },
+    {
+      "id": "6b18cc34e47e65238ad34ba3",
+      "company": "Absci",
+      "title": "AI Research Intern, Antibody Design",
+      "locations": [
+        "New York City"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 124800,
+        "annual_max": 156000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 124800.0,
+        "max": 156000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T20:18:21.566",
+      "last_checked_at": "2026-12-09T03:34:12.311",
+      "apply_url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7",
+      "job_url": "https://jobsglitch.com/jobs/6b18cc34e47e65238ad34ba3",
+      "source": "ashby"
+    },
+    {
+      "id": "6b18b834e47e65238acbd097",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "locations": [
+        "Mountain View, California"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 124800,
+        "annual_max": 124800,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 124800.0,
+        "max": 124800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T20:02:42.000",
+      "last_checked_at": "2026-12-09T15:54:33.232",
+      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "job_url": "https://jobsglitch.com/jobs/6b18b834e47e65238acbd097",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b18a89be47e65238ac648cf",
+      "company": "Samsung Research America Internship",
+      "title": "2027 Summer Intern, Computational Designer, 3D Specialist",
+      "locations": [
+        "201 Spear Street, San Francisco, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 74880,
+        "annual_max": 131040,
+        "currency": "USD",
+        "band": "50k-75k",
+        "min": 74880.0,
+        "max": 131040.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T19:17:46.000",
+      "last_checked_at": "2026-12-09T19:02:44.248",
+      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002",
+      "job_url": "https://jobsglitch.com/jobs/6b18a89be47e65238ac648cf",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b18a89be47e65238ac648cd",
+      "company": "Samsung Research America Internship",
+      "title": "2027 Summer Intern, Computational Designer",
+      "locations": [
+        "201 Spear Street, San Francisco, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 74880,
+        "annual_max": 131040,
+        "currency": "USD",
+        "band": "50k-75k",
+        "min": 74880.0,
+        "max": 131040.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T19:16:34.000",
+      "last_checked_at": "2026-12-09T19:02:44.248",
+      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002",
+      "job_url": "https://jobsglitch.com/jobs/6b18a89be47e65238ac648cd",
+      "source": "greenhouse"
+    },
     {
       "id": "6b18263ce47e65238a9f0b89",
       "company": "Trilon Group",
@@ -24,10 +267,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T15:46:00.557",
-      "last_checked_at": "2026-12-08T15:46:06.242",
+      "last_checked_at": "2026-12-09T06:41:37.540",
       "apply_url": "https://trilongroup.pinpointhq.com/en/postings/f2c43ca1-7381-4bad-a0bc-4bd9c779bbf9",
       "job_url": "https://jobsglitch.com/jobs/6b18263ce47e65238a9f0b89",
       "source": "pinpoint"
+    },
+    {
+      "id": "6b186aabe47e65238ab50e89",
+      "company": "Wincent",
+      "title": "Quantitative Research Internship - Quant Research/Trading - starting Summer 2027",
+      "locations": [
+        "Bratislava"
+      ],
+      "countries": [
+        "Slovakia"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "50k-75k",
+        "min": 60000.0,
+        "max": 60000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T15:00:09.529",
+      "last_checked_at": "2026-12-09T14:38:14.972",
+      "apply_url": "https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6",
+      "job_url": "https://jobsglitch.com/jobs/6b186aabe47e65238ab50e89",
+      "source": "ashby"
     },
     {
       "id": "6b182865e47e65238a9fba53",
@@ -51,10 +321,65 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T14:57:18.000",
-      "last_checked_at": "2026-12-08T15:55:17.514",
+      "last_checked_at": "2026-12-09T05:59:53.960",
       "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006",
       "job_url": "https://jobsglitch.com/jobs/6b182865e47e65238a9fba53",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b1849dae47e65238aa99e29",
+      "company": "National Life Insurance Company",
+      "title": "Data Science Intern – Summer 2027",
+      "locations": [
+        "Addison, TX; Montpelier, VT"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 39520,
+        "annual_max": 58240,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 39520.0,
+        "max": 58240.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T14:56:58.000",
+      "last_checked_at": "2026-12-09T13:42:41.451",
+      "apply_url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+      "job_url": "https://jobsglitch.com/jobs/6b1849dae47e65238aa99e29",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b184eb1e47e65238aaafd73",
+      "company": "Monteith Construction",
+      "title": "Construction Operations Intern",
+      "locations": [
+        "Winston Salem, NC",
+        "Myrtle Beach, SC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 36400,
+        "annual_max": 36400,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 36400.0,
+        "max": 36400.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T14:42:13.869",
+      "last_checked_at": "2026-12-09T06:39:32.336",
+      "apply_url": "https://ats.rippling.com/monteith/jobs/0b92bcd1-c429-4a91-b43e-17cd74251b5c",
+      "job_url": "https://jobsglitch.com/jobs/6b184eb1e47e65238aaafd73",
+      "source": "rippling"
     },
     {
       "id": "6b181cbde47e65238a9bb66d",
@@ -78,7 +403,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T13:57:31.000",
-      "last_checked_at": "2026-12-08T15:05:34.974",
+      "last_checked_at": "2026-12-09T15:30:48.849",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
       "job_url": "https://jobsglitch.com/jobs/6b181cbde47e65238a9bb66d",
       "source": "greenhouse"
@@ -105,7 +430,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T13:56:16.000",
-      "last_checked_at": "2026-12-08T15:05:34.974",
+      "last_checked_at": "2026-12-09T15:30:48.849",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
       "job_url": "https://jobsglitch.com/jobs/6b181cbde47e65238a9bb66c",
       "source": "greenhouse"
@@ -132,7 +457,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T13:54:38.000",
-      "last_checked_at": "2026-12-08T15:05:34.974",
+      "last_checked_at": "2026-12-09T15:30:48.849",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
       "job_url": "https://jobsglitch.com/jobs/6b181cbde47e65238a9bb66b",
       "source": "greenhouse"
@@ -159,10 +484,64 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T13:39:39.000",
-      "last_checked_at": "2026-12-08T15:55:17.514",
+      "last_checked_at": "2026-12-09T05:59:53.960",
       "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006",
       "job_url": "https://jobsglitch.com/jobs/6b182865e47e65238a9fba54",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b191b35e47e65238aecf2d1",
+      "company": "Beglaubigt.de",
+      "title": "Founder Associate Intern (m/w/d)",
+      "locations": [
+        "Berlin, Deutschland"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "<30k",
+        "min": 28800.0,
+        "max": 30000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T10:01:44.951",
+      "last_checked_at": "2026-12-09T09:11:17.117",
+      "apply_url": "https://join.com/companies/beglaubigtde/17022538-founder-associate-intern-m-w-d",
+      "job_url": "https://jobsglitch.com/jobs/6b191b35e47e65238aecf2d1",
+      "source": "join_com"
+    },
+    {
+      "id": "6b18ca86e47e65238ad2be7e",
+      "company": "Atrya",
+      "title": "Internship – Founders' Associate (m/f/d)",
+      "locations": [
+        "Berlin, Germany"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 30000.0,
+        "max": null,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T09:50:51.275",
+      "last_checked_at": "2026-12-09T03:27:02.526",
+      "apply_url": "https://join.com/companies/atryaio/17022417-internship-founders-associate-m-f-d",
+      "job_url": "https://jobsglitch.com/jobs/6b18ca86e47e65238ad2be7e",
+      "source": "join_com"
     },
     {
       "id": "6b17ff24e47e65238a91585c",
@@ -186,7 +565,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T09:23:05.884",
-      "last_checked_at": "2026-12-08T12:59:16.170",
+      "last_checked_at": "2026-12-09T06:59:28.770",
       "apply_url": "https://jobs.ashbyhq.com/bliro/774822e1-e15a-42d3-bac9-0a8b6b16cb1a",
       "job_url": "https://jobsglitch.com/jobs/6b17ff24e47e65238a91585c",
       "source": "ashby"
@@ -213,7 +592,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T05:35:49.000",
-      "last_checked_at": "2026-12-08T06:02:38.963",
+      "last_checked_at": "2026-12-09T15:48:39.599",
       "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
       "job_url": "https://jobsglitch.com/jobs/6b179d7ee47e65238a727356",
       "source": "greenhouse"
@@ -240,10 +619,64 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-08T00:04:45.000",
-      "last_checked_at": "2026-12-08T03:09:20.403",
+      "last_checked_at": "2026-12-09T14:17:36.660",
       "apply_url": "https://job-boards.greenhouse.io/valaratomics/jobs/4534647009",
       "job_url": "https://jobsglitch.com/jobs/6b1774dfe47e65238a6613e9",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b183b79e47e65238aa5d353",
+      "company": "Sourcebooks",
+      "title": "Summer Intern – Children’s Design, Sourcebooks Kids (Naperville, IL)",
+      "locations": [
+        "Naperville, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 35360,
+        "annual_max": 35360,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 35360.0,
+        "max": 35360.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T00:00:00.000",
+      "last_checked_at": "2026-12-09T05:16:51.071",
+      "apply_url": "https://sourcebooks.applytojob.com/apply/adNqDP2X8e/Summer-Intern-Childrens-Design-Sourcebooks-Kids-Naperville-IL",
+      "job_url": "https://jobsglitch.com/jobs/6b183b79e47e65238aa5d353",
+      "source": "jazzhr"
+    },
+    {
+      "id": "6b18e7b0e47e65238adb9b57",
+      "company": "Christianson PLLP",
+      "title": "Accounting Internship - 2028",
+      "locations": [
+        "Willmar, MN"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 45760,
+        "annual_max": 49920,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 45760.0,
+        "max": 49920.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T00:00:00.000",
+      "last_checked_at": "2026-12-09T05:31:28.706",
+      "apply_url": "https://christiansonpllp.applytojob.com/apply/OwxrZUC43U/Accounting-Internship-2028",
+      "job_url": "https://jobsglitch.com/jobs/6b18e7b0e47e65238adb9b57",
+      "source": "jazzhr"
     },
     {
       "id": "6b17889ae47e65238a6c5fa9",
@@ -267,7 +700,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T22:49:33.169",
-      "last_checked_at": "2026-12-08T17:03:46.475",
+      "last_checked_at": "2026-12-09T09:03:56.622",
       "apply_url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
       "job_url": "https://jobsglitch.com/jobs/6b17889ae47e65238a6c5fa9",
       "source": "ashby"
@@ -295,7 +728,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T21:36:06.512",
-      "last_checked_at": "2026-12-08T14:35:21.398",
+      "last_checked_at": "2026-12-09T05:20:31.292",
       "apply_url": "https://jobs.lever.co/sprucestreetcomp/018f833b-9621-4fd3-a958-4f1e2fc91b5a",
       "job_url": "https://jobsglitch.com/jobs/6b1757afe47e65238a5d3bb2",
       "source": "lever"
@@ -322,7 +755,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T20:02:11.576",
-      "last_checked_at": "2026-12-08T10:21:33.353",
+      "last_checked_at": "2026-12-09T10:52:19.171",
       "apply_url": "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a",
       "job_url": "https://jobsglitch.com/jobs/6b172731e47e65238a4fe352",
       "source": "ashby"
@@ -349,7 +782,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T20:00:03.000",
-      "last_checked_at": "2026-12-08T13:59:19.253",
+      "last_checked_at": "2026-12-09T05:59:31.584",
       "apply_url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
       "job_url": "https://jobsglitch.com/jobs/6b17234ae47e65238a4ec382",
       "source": "greenhouse"
@@ -376,7 +809,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T20:00:03.000",
-      "last_checked_at": "2026-12-08T13:59:19.253",
+      "last_checked_at": "2026-12-09T05:59:31.584",
       "apply_url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
       "job_url": "https://jobsglitch.com/jobs/6b17234ae47e65238a4ec3a9",
       "source": "greenhouse"
@@ -403,7 +836,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T20:00:02.000",
-      "last_checked_at": "2026-12-08T13:59:19.253",
+      "last_checked_at": "2026-12-09T05:59:31.584",
       "apply_url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
       "job_url": "https://jobsglitch.com/jobs/6b172349e47e65238a4ec35d",
       "source": "greenhouse"
@@ -430,7 +863,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T19:47:50.000",
-      "last_checked_at": "2026-12-08T11:57:18.518",
+      "last_checked_at": "2026-12-09T15:54:33.232",
       "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
       "job_url": "https://jobsglitch.com/jobs/6b171830e47e65238a4bb77f",
       "source": "greenhouse"
@@ -457,7 +890,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T19:15:32.000",
-      "last_checked_at": "2026-12-08T15:33:14.211",
+      "last_checked_at": "2026-12-09T18:33:37.034",
       "apply_url": "https://sustainablecomfort.recruitee.com/o/spring27pm",
       "job_url": "https://jobsglitch.com/jobs/6b18233ae47e65238a9e2733",
       "source": "recruitee"
@@ -484,10 +917,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T18:06:27.000",
-      "last_checked_at": "2026-12-08T17:02:16.346",
+      "last_checked_at": "2026-12-09T19:02:44.248",
       "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
       "job_url": "https://jobsglitch.com/jobs/6b173adce47e65238a553468",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b18a9a6e47e65238ac6a969",
+      "company": "TikTok",
+      "title": "Platform & Automation Project Intern (AI Data Service and Operations) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+      "locations": [
+        "San Jose, California, United States of America"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 52000,
+        "annual_max": 52000,
+        "currency": "USD",
+        "band": "50k-75k",
+        "min": 52000.0,
+        "max": 52000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T17:07:30.000",
+      "last_checked_at": "2026-12-09T13:09:03.198",
+      "apply_url": "https://lifeattiktok.com/search/7716609901754370357",
+      "job_url": "https://jobsglitch.com/jobs/6b18a9a6e47e65238ac6a969",
+      "source": "tiktok"
     },
     {
       "id": "6b16d976e47e65238a37ad4f",
@@ -511,7 +971,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T16:06:10.802",
-      "last_checked_at": "2026-12-08T05:52:52.536",
+      "last_checked_at": "2026-12-09T13:10:58.218",
       "apply_url": "https://trilongroup.pinpointhq.com/en/postings/baa62d6e-c3f0-4dc2-a427-d9ec7db0b8ae",
       "job_url": "https://jobsglitch.com/jobs/6b16d976e47e65238a37ad4f",
       "source": "pinpoint"
@@ -539,10 +999,64 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T05:19:53.283",
-      "last_checked_at": "2026-12-08T07:21:47.266",
+      "last_checked_at": "2026-12-09T11:42:52.422",
       "apply_url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
       "job_url": "https://jobsglitch.com/jobs/6b16485ae47e65238a0a9917",
       "source": "ashby"
+    },
+    {
+      "id": "6b183b79e47e65238aa5d350",
+      "company": "Sourcebooks",
+      "title": "Summer Intern – Children's Editorial, Sourcebooks Kids (Naperville, IL)",
+      "locations": [
+        "Naperville, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 35360,
+        "annual_max": 35360,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 35360.0,
+        "max": 35360.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T00:00:00.000",
+      "last_checked_at": "2026-12-09T05:16:51.071",
+      "apply_url": "https://sourcebooks.applytojob.com/apply/roRZz7WCrj/Summer-Intern-Childrens-Editorial-Sourcebooks-Kids-Naperville-IL",
+      "job_url": "https://jobsglitch.com/jobs/6b183b79e47e65238aa5d350",
+      "source": "jazzhr"
+    },
+    {
+      "id": "6b183b79e47e65238aa5d352",
+      "company": "Sourcebooks",
+      "title": "Summer Intern - Adult Editorial, Poisoned Pen Press (Naperville, IL)",
+      "locations": [
+        "Naperville, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 35360,
+        "annual_max": 35360,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 35360.0,
+        "max": 35360.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T00:00:00.000",
+      "last_checked_at": "2026-12-09T05:16:51.071",
+      "apply_url": "https://sourcebooks.applytojob.com/apply/t0N12NcW4E/Summer-Intern-Adult-Editorial-Poisoned-Pen-Press-Naperville-IL",
+      "job_url": "https://jobsglitch.com/jobs/6b183b79e47e65238aa5d352",
+      "source": "jazzhr"
     },
     {
       "id": "6b16d727e47e65238a370a79",
@@ -567,7 +1081,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T00:00:00.000",
-      "last_checked_at": "2026-12-08T06:56:30.841",
+      "last_checked_at": "2026-12-09T18:34:19.613",
       "apply_url": "https://www.paycomonline.net/v4/ats/web.php/portal/22fe6fad60a42ea7a89c18119765f4ba/jobs/522770",
       "job_url": "https://jobsglitch.com/jobs/6b16d727e47e65238a370a79",
       "source": "paycom"
@@ -594,7 +1108,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T00:00:00.000",
-      "last_checked_at": "2026-12-08T11:55:47.163",
+      "last_checked_at": "2026-12-09T11:31:11.957",
       "apply_url": "https://lalandbaptiste.applytojob.com/apply/DQx0x7hXly/Civil-Engineer-Entry-Level",
       "job_url": "https://jobsglitch.com/jobs/6b171d46e47e65238a4d0eb0",
       "source": "jazzhr"
@@ -621,7 +1135,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-06T12:58:21.236",
-      "last_checked_at": "2026-12-08T07:03:49.020",
+      "last_checked_at": "2026-12-09T11:34:10.254",
       "apply_url": "https://jobs.lever.co/openx/9802af50-98bd-4684-8cee-e5586147f996",
       "job_url": "https://jobsglitch.com/jobs/6b16fbf7e47e65238a41f876",
       "source": "lever"
@@ -646,7 +1160,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T19:13:20.036",
-      "last_checked_at": "2026-12-08T01:13:46.545",
+      "last_checked_at": "2026-12-09T01:13:49.206",
       "apply_url": "https://multiplier-careers.pinpointhq.com/en/postings/306d7cfd-909f-435b-ae8e-11af377a358e",
       "job_url": "https://jobsglitch.com/jobs/6b146250e47e65238a7bb1bc",
       "source": "pinpoint"
@@ -673,7 +1187,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T10:50:32.000",
-      "last_checked_at": "2026-12-08T08:47:27.731",
+      "last_checked_at": "2026-12-09T16:47:48.374",
       "apply_url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
       "job_url": "https://jobsglitch.com/jobs/6b13f07a725b5aba2e54b977",
       "source": "greenhouse"
@@ -700,7 +1214,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T22:22:33.899",
-      "last_checked_at": "2026-12-08T06:07:26.709",
+      "last_checked_at": "2026-12-09T14:07:50.192",
       "apply_url": "https://jobs.ashbyhq.com/bravehealth/7bec6d19-16b9-44a6-a5f2-0adf13cbedfd",
       "job_url": "https://jobsglitch.com/jobs/6b1391a3b55cab6e80283085",
       "source": "ashby"
@@ -727,7 +1241,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T22:22:19.415",
-      "last_checked_at": "2026-12-08T06:07:26.709",
+      "last_checked_at": "2026-12-09T14:07:50.192",
       "apply_url": "https://jobs.ashbyhq.com/bravehealth/3c9132de-4b0d-4889-9bbe-5bcbfab2e37a",
       "job_url": "https://jobsglitch.com/jobs/6b1391a3b55cab6e80283089",
       "source": "ashby"
@@ -754,7 +1268,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T21:06:33.424",
-      "last_checked_at": "2026-12-08T05:35:15.091",
+      "last_checked_at": "2026-12-09T13:35:39.945",
       "apply_url": "https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a",
       "job_url": "https://jobsglitch.com/jobs/6b135325b55cab6e8013ae59",
       "source": "ashby"
@@ -781,7 +1295,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T20:49:23.389",
-      "last_checked_at": "2026-12-08T06:31:40.011",
+      "last_checked_at": "2026-12-09T14:37:57.340",
       "apply_url": "https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700",
       "job_url": "https://jobsglitch.com/jobs/6b13275758a48a42197ed5f6",
       "source": "pinpoint"
@@ -808,7 +1322,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T20:08:29.610",
-      "last_checked_at": "2026-12-08T10:56:06.308",
+      "last_checked_at": "2026-12-09T01:56:11.348",
       "apply_url": "https://upway.pinpointhq.com/en/postings/60ca0bcd-b555-466f-8080-1a43ad2c62ab",
       "job_url": "https://jobsglitch.com/jobs/6b131dbf58a48a42197ba6f7",
       "source": "pinpoint"
@@ -833,7 +1347,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T16:36:31.495",
-      "last_checked_at": "2026-12-08T05:11:43.326",
+      "last_checked_at": "2026-12-09T13:12:10.019",
       "apply_url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
       "job_url": "https://jobsglitch.com/jobs/6b13056658a48a42197242ec",
       "source": "ashby"
@@ -861,7 +1375,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T16:06:12.901",
-      "last_checked_at": "2026-12-08T10:17:41.111",
+      "last_checked_at": "2026-12-09T14:48:15.456",
       "apply_url": "https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad",
       "job_url": "https://jobsglitch.com/jobs/6b12f56d58a48a42196d7c7d",
       "source": "ashby"
@@ -889,7 +1403,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T07:15:25.000",
-      "last_checked_at": "2026-12-08T13:03:33.762",
+      "last_checked_at": "2026-12-09T13:09:03.198",
       "apply_url": "https://lifeattiktok.com/search/7715344069258381573",
       "job_url": "https://jobsglitch.com/jobs/6b16a76fe47e65238a278f33",
       "source": "tiktok"
@@ -916,7 +1430,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T07:00:43.000",
-      "last_checked_at": "2026-12-07T20:16:11.382",
+      "last_checked_at": "2026-12-08T20:16:23.191",
       "apply_url": "https://swlog.recruitee.com/o/marketing-intern",
       "job_url": "https://jobsglitch.com/jobs/6b12cb15606a0fc8800193ca",
       "source": "recruitee"
@@ -943,7 +1457,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T01:06:47.000",
-      "last_checked_at": "2026-12-08T13:03:33.762",
+      "last_checked_at": "2026-12-09T13:09:03.198",
       "apply_url": "https://lifeattiktok.com/search/7715249071558084869",
       "job_url": "https://jobsglitch.com/jobs/6b1360e9b55cab6e8017b2c0",
       "source": "tiktok"
@@ -971,7 +1485,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T01:01:39.000",
-      "last_checked_at": "2026-12-08T13:03:33.762",
+      "last_checked_at": "2026-12-09T13:09:03.198",
       "apply_url": "https://lifeattiktok.com/search/7715247750312544517",
       "job_url": "https://jobsglitch.com/jobs/6b1360e9b55cab6e8017b2c1",
       "source": "tiktok"
@@ -998,7 +1512,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:57:09.476",
-      "last_checked_at": "2026-12-08T01:52:36.448",
+      "last_checked_at": "2026-12-09T09:52:58.166",
       "apply_url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50",
       "job_url": "https://jobsglitch.com/jobs/6b122e288a6687c23197c4c8",
       "source": "ashby"
@@ -1025,37 +1539,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:36:52.602",
-      "last_checked_at": "2026-12-08T13:34:58.680",
+      "last_checked_at": "2026-12-09T17:35:25.931",
       "apply_url": "https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8",
       "job_url": "https://jobsglitch.com/jobs/6b1233a08a6687c2319a3127",
       "source": "ashby"
     },
     {
-      "id": "6b1263068a6687c231a978fc",
-      "company": "TikTok",
-      "title": "Eco & Social Creation Project Intern (AI Data Service and Operations) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+      "id": "6b189f11e47e65238ac36838",
+      "company": "Agora",
+      "title": "Copy of Legal Intern – Contract & Governance Focus",
       "locations": [
-        "San Jose, California, United States of America"
+        "Santa Clara, CA"
       ],
       "countries": [
         "United States"
       ],
-      "remote_friendly": null,
+      "remote_friendly": false,
       "salary": {
-        "annual_min": 52000,
+        "annual_min": 41600,
         "annual_max": 52000,
         "currency": "USD",
-        "band": "50k-75k",
-        "min": 52000.0,
+        "band": "30k-50k",
+        "min": 41600.0,
         "max": 52000.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-12-04T00:21:20.000",
-      "last_checked_at": "2026-12-08T13:03:33.762",
-      "apply_url": "https://lifeattiktok.com/search/7715237361527572741",
-      "job_url": "https://jobsglitch.com/jobs/6b1263068a6687c231a978fc",
-      "source": "tiktok"
+      "posted_at": "2026-12-04T00:17:21.460",
+      "last_checked_at": "2026-12-09T13:40:47.285",
+      "apply_url": "https://ats.rippling.com/agora/jobs/0991fe56-8834-4e2c-9f57-03bc328853f4",
+      "job_url": "https://jobsglitch.com/jobs/6b189f11e47e65238ac36838",
+      "source": "rippling"
     },
     {
       "id": "6b13a6f40f261a7383f6b753",
@@ -1079,90 +1593,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T17:16:14.078",
+      "last_checked_at": "2026-12-09T05:16:51.071",
       "apply_url": "https://sourcebooks.applytojob.com/apply/oe339ZWzdB/Summer-Intern-Adult-Nonfiction-Marketing-Publicity",
       "job_url": "https://jobsglitch.com/jobs/6b13a6f40f261a7383f6b753",
-      "source": "jazzhr"
-    },
-    {
-      "id": "6b13a6f40f261a7383f6b755",
-      "company": "Sourcebooks",
-      "title": "Summer Intern – Adult Fiction Marketing & Publicity",
-      "locations": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 41600,
-        "annual_max": 41600,
-        "currency": "USD",
-        "band": "30k-50k",
-        "min": 41600.0,
-        "max": 41600.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T17:16:14.078",
-      "apply_url": "https://sourcebooks.applytojob.com/apply/9qx6pwhhxj/Summer-Intern-Adult-Fiction-Marketing-Publicity",
-      "job_url": "https://jobsglitch.com/jobs/6b13a6f40f261a7383f6b755",
-      "source": "jazzhr"
-    },
-    {
-      "id": "6b13a6f40f261a7383f6b756",
-      "company": "Sourcebooks",
-      "title": "Summer Intern - Customer Experience & Fulfillment",
-      "locations": [
-        "Naperville, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 35360,
-        "annual_max": 35360,
-        "currency": "USD",
-        "band": "30k-50k",
-        "min": 35360.0,
-        "max": 35360.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T17:16:14.078",
-      "apply_url": "https://sourcebooks.applytojob.com/apply/1qJJR2NwYF/Summer-Intern-Customer-Experience-Fulfillment",
-      "job_url": "https://jobsglitch.com/jobs/6b13a6f40f261a7383f6b756",
-      "source": "jazzhr"
-    },
-    {
-      "id": "6b13a6f40f261a7383f6b757",
-      "company": "Sourcebooks",
-      "title": "Summer Intern - Human Resources",
-      "locations": [
-        "Naperville, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 35360,
-        "annual_max": 35360,
-        "currency": "USD",
-        "band": "30k-50k",
-        "min": 35360.0,
-        "max": 35360.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T17:16:14.078",
-      "apply_url": "https://sourcebooks.applytojob.com/apply/C0Sjx5PAny/Summer-Intern-Human-Resources",
-      "job_url": "https://jobsglitch.com/jobs/6b13a6f40f261a7383f6b757",
       "source": "jazzhr"
     },
     {
@@ -1187,7 +1620,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-08T16:46:00.620",
+      "last_checked_at": "2026-12-09T08:07:29.207",
       "apply_url": "https://cumberlandcountygovernment.applytojob.com/apply/rZ6vLQbXPW/Intern",
       "job_url": "https://jobsglitch.com/jobs/6b1337dab55cab6e800c28f6",
       "source": "jazzhr"
@@ -1241,7 +1674,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-08T06:01:43.455",
+      "last_checked_at": "2026-12-09T12:48:34.487",
       "apply_url": "https://ardmoreroderick.applytojob.com/apply/dbgXyOEzO0/Civil-Engineering-Design-Intern2612230YKI02",
       "job_url": "https://jobsglitch.com/jobs/6b143c4a725b5aba2e6df3e2",
       "source": "jazzhr"
@@ -1268,7 +1701,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:24:44.571",
-      "last_checked_at": "2026-12-08T14:14:11.765",
+      "last_checked_at": "2026-12-09T06:14:22.166",
       "apply_url": "https://jobs.lever.co/esrtreit/f9b99c09-6bca-4e54-9033-30ca7dfd47c7",
       "job_url": "https://jobsglitch.com/jobs/6b120c6f0cd1cf477ed7399f",
       "source": "lever"
@@ -1295,7 +1728,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T18:01:33.000",
-      "last_checked_at": "2026-12-08T08:09:01.200",
+      "last_checked_at": "2026-12-09T08:14:38.648",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
       "job_url": "https://jobsglitch.com/jobs/6b11b737fb3d8cb5d3f62168",
       "source": "oracle_hcm"
@@ -1322,7 +1755,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T14:44:57.728",
-      "last_checked_at": "2026-12-08T09:08:58.334",
+      "last_checked_at": "2026-12-09T17:09:26.183",
       "apply_url": "https://jobs.ashbyhq.com/podium-automation/3350ce06-fbc8-41ad-9d72-06ee67929e0b",
       "job_url": "https://jobsglitch.com/jobs/6b1185a263b36febd1bcf705",
       "source": "ashby"
@@ -1349,7 +1782,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T14:09:51.929",
-      "last_checked_at": "2026-12-08T07:04:29.957",
+      "last_checked_at": "2026-12-09T11:35:09.815",
       "apply_url": "https://jobs.lever.co/bigblue/c28a68cb-ff36-421c-bf82-3c6762cf100e",
       "job_url": "https://jobsglitch.com/jobs/6b11b555fb3d8cb5d3f58ba5",
       "source": "lever"
@@ -1378,7 +1811,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T13:34:32.990",
-      "last_checked_at": "2026-12-08T03:23:58.201",
+      "last_checked_at": "2026-12-09T11:24:39.033",
       "apply_url": "https://jobs.ashbyhq.com/achira/54d4c7fa-0668-4680-a654-87518e548d6a",
       "job_url": "https://jobsglitch.com/jobs/6b122de28a6687c231979d04",
       "source": "ashby"
@@ -1403,7 +1836,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T08:17:36.379",
-      "last_checked_at": "2026-12-08T02:07:57.732",
+      "last_checked_at": "2026-12-09T10:46:20.784",
       "apply_url": "https://jobs.lever.co/neowiz/34114fc5-fccd-4d2c-8823-af07045e759e",
       "job_url": "https://jobsglitch.com/jobs/6b118a5b63b36febd1bea71c",
       "source": "lever"
@@ -1430,7 +1863,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-07T19:30:17.956",
+      "last_checked_at": "2026-12-08T19:31:35.768",
       "apply_url": "https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship",
       "job_url": "https://jobsglitch.com/jobs/6b12c03c606a0fc880fd4dc5",
       "source": "jazzhr"
@@ -1457,7 +1890,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-08T08:59:24.985",
+      "last_checked_at": "2026-12-09T09:56:34.372",
       "apply_url": "https://avasant.applytojob.com/apply/yHSHutGsUh/Presidential-Intern",
       "job_url": "https://jobsglitch.com/jobs/6b13143658a48a421978aada",
       "source": "jazzhr"
@@ -1490,33 +1923,6 @@
       "source": "workday"
     },
     {
-      "id": "6b10f73995371b7a832107ea",
-      "company": "Samsung Research America Internship",
-      "title": "2027 Summer Intern, AI Wireless Research",
-      "locations": [
-        "Berkeley Heights, New Jersey, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 99840,
-        "annual_max": 131040,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 99840.0,
-        "max": 131040.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T23:33:19.000",
-      "last_checked_at": "2026-12-08T17:02:16.346",
-      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
-      "job_url": "https://jobsglitch.com/jobs/6b10f73995371b7a832107ea",
-      "source": "greenhouse"
-    },
-    {
       "id": "6b10c8de10738c20900cd633",
       "company": "Shield",
       "title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
@@ -1538,7 +1944,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:27:09.164",
-      "last_checked_at": "2026-12-08T03:21:07.741",
+      "last_checked_at": "2026-12-09T11:42:52.422",
       "apply_url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef",
       "job_url": "https://jobsglitch.com/jobs/6b10c8de10738c20900cd633",
       "source": "ashby"
@@ -1565,7 +1971,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T22:17:20.565",
-      "last_checked_at": "2026-12-08T14:14:11.765",
+      "last_checked_at": "2026-12-09T06:14:22.166",
       "apply_url": "https://jobs.lever.co/esrtreit/8431775c-db53-425a-a888-c71a93fc00c6",
       "job_url": "https://jobsglitch.com/jobs/6b109ea03446d0360735393a",
       "source": "lever"
@@ -1592,7 +1998,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T21:50:37.433",
-      "last_checked_at": "2026-12-08T14:14:11.765",
+      "last_checked_at": "2026-12-09T06:14:22.166",
       "apply_url": "https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
       "job_url": "https://jobsglitch.com/jobs/6b109ea03446d0360735393b",
       "source": "lever"
@@ -1619,7 +2025,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:57:14.203",
-      "last_checked_at": "2026-12-08T05:35:15.091",
+      "last_checked_at": "2026-12-09T13:35:39.945",
       "apply_url": "https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d",
       "job_url": "https://jobsglitch.com/jobs/6b10d0be10738c20900f88cd",
       "source": "ashby"
@@ -1647,7 +2053,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:38:28.786",
-      "last_checked_at": "2026-12-07T19:27:13.922",
+      "last_checked_at": "2026-12-08T19:27:23.694",
       "apply_url": "https://ats.rippling.com/kuvare-jobs/jobs/78e3a53b-8167-46f0-a653-bac03c972f1a",
       "job_url": "https://jobsglitch.com/jobs/6b10b8ef10738c209007be57",
       "source": "rippling"
@@ -1674,7 +2080,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:04:40.350",
-      "last_checked_at": "2026-12-08T16:29:37.773",
+      "last_checked_at": "2026-12-09T05:30:04.810",
       "apply_url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
       "job_url": "https://jobsglitch.com/jobs/6b10c7e110738c20900c773b",
       "source": "lever"
@@ -1701,7 +2107,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T17:34:14.000",
-      "last_checked_at": "2026-12-08T06:25:12.622",
+      "last_checked_at": "2026-12-09T13:42:41.451",
       "apply_url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009",
       "job_url": "https://jobsglitch.com/jobs/6b10692e1445b104dfffa8ad",
       "source": "greenhouse"
@@ -1728,7 +2134,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T16:37:03.000",
-      "last_checked_at": "2026-12-08T05:03:58.636",
+      "last_checked_at": "2026-12-09T09:49:51.143",
       "apply_url": "https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923",
       "job_url": "https://jobsglitch.com/jobs/6b104c071445b104dff6d44c",
       "source": "greenhouse"
@@ -1755,7 +2161,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T15:07:07.527",
-      "last_checked_at": "2026-12-08T02:43:56.896",
+      "last_checked_at": "2026-12-09T10:44:28.637",
       "apply_url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735",
       "job_url": "https://jobsglitch.com/jobs/6b1048861445b104dff5b439",
       "source": "ashby"
@@ -1782,7 +2188,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T05:31:01.344",
-      "last_checked_at": "2026-12-08T08:07:57.718",
+      "last_checked_at": "2026-12-09T08:17:29.072",
       "apply_url": "https://ats.rippling.com/hello82-careers/jobs/153dcd76-4240-4828-b234-012ecc8a9dac",
       "job_url": "https://jobsglitch.com/jobs/6b0fc6facd9baf68ca3453d3",
       "source": "rippling"
@@ -1809,7 +2215,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T05:00:00.000",
-      "last_checked_at": "2026-12-08T15:56:38.862",
+      "last_checked_at": "2026-12-09T09:46:12.141",
       "apply_url": "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job",
       "job_url": "https://jobsglitch.com/jobs/6b108e83bbdea8a71e7eeeaa",
       "source": "icims"
@@ -1836,7 +2242,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T03:49:06.186",
-      "last_checked_at": "2026-12-08T06:31:40.011",
+      "last_checked_at": "2026-12-09T14:37:57.340",
       "apply_url": "https://impulsespace.pinpointhq.com/en/postings/3de2be5e-c5ba-4594-ace0-eb74bcf81ae1",
       "job_url": "https://jobsglitch.com/jobs/6b0f9532cd9baf68ca24f090",
       "source": "pinpoint"
@@ -1863,7 +2269,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T00:13:38.000",
-      "last_checked_at": "2026-12-08T12:25:26.266",
+      "last_checked_at": "2026-12-09T15:48:39.599",
       "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
       "job_url": "https://jobsglitch.com/jobs/6b0f64fecd9baf68ca13e3cc",
       "source": "greenhouse"
@@ -1890,7 +2296,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-08T10:45:51.827",
+      "last_checked_at": "2026-12-09T01:46:09.570",
       "apply_url": "https://rosenyc.applytojob.com/apply/P02glhleUa/Summer-Intern-777-Third-Avenue-New-York-NY-10017",
       "job_url": "https://jobsglitch.com/jobs/6b10f7c895371b7a83214409",
       "source": "jazzhr"
@@ -1944,37 +2350,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-07T23:42:27.044",
+      "last_checked_at": "2026-12-08T20:54:18.343",
       "apply_url": "https://apply.workable.com/j/26662D53C4",
       "job_url": "https://jobsglitch.com/jobs/6b1699e4e47e65238a235f19",
       "source": "workable"
-    },
-    {
-      "id": "6b0f67e1cd9baf68ca14f440",
-      "company": "NewsBreak",
-      "title": "Data Infra Engineer, New Grad",
-      "locations": [
-        "Mountain View, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 135000,
-        "annual_max": 155000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 135000.0,
-        "max": 155000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T23:53:10.000",
-      "last_checked_at": "2026-12-08T06:08:37.857",
-      "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
-      "job_url": "https://jobsglitch.com/jobs/6b0f67e1cd9baf68ca14f440",
-      "source": "greenhouse"
     },
     {
       "id": "6b0f818acd9baf68ca1dc61f",
@@ -1998,36 +2377,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T22:33:27.000",
-      "last_checked_at": "2026-12-08T04:31:25.981",
+      "last_checked_at": "2026-12-09T11:23:05.342",
       "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
       "job_url": "https://jobsglitch.com/jobs/6b0f818acd9baf68ca1dc61f",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0f8973cd9baf68ca20523e",
-      "company": "Samsung Research America Internship",
-      "title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
-      "locations": [
-        "6105 Tennyson Pkwy, Suite 300, Plano TX 75024"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 91520,
-        "annual_max": 122720,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 91520.0,
-        "max": 122720.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T21:44:43.000",
-      "last_checked_at": "2026-12-08T17:02:16.346",
-      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002",
-      "job_url": "https://jobsglitch.com/jobs/6b0f8973cd9baf68ca20523e",
       "source": "greenhouse"
     },
     {
@@ -2052,7 +2404,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T21:12:21.000",
-      "last_checked_at": "2026-12-08T11:48:12.038",
+      "last_checked_at": "2026-12-09T01:08:16.084",
       "apply_url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009",
       "job_url": "https://jobsglitch.com/jobs/6b0f5bc07f80881422b8762f",
       "source": "greenhouse"
@@ -2079,7 +2431,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T20:59:42.000",
-      "last_checked_at": "2026-12-08T05:03:58.636",
+      "last_checked_at": "2026-12-09T09:49:51.143",
       "apply_url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
       "job_url": "https://jobsglitch.com/jobs/6b0f51c67f80881422b62513",
       "source": "greenhouse"
@@ -2106,7 +2458,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T20:44:43.849",
-      "last_checked_at": "2026-12-08T08:51:17.207",
+      "last_checked_at": "2026-12-09T16:51:38.572",
       "apply_url": "https://jobs.ashbyhq.com/networkright/d8f4db4d-0799-46b6-b315-6d28ccfc0164",
       "job_url": "https://jobsglitch.com/jobs/6b0f353b7f80881422aeb2d7",
       "source": "ashby"
@@ -2133,7 +2485,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:49:35.000",
-      "last_checked_at": "2026-12-08T05:14:39.772",
+      "last_checked_at": "2026-12-09T07:09:54.152",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
       "job_url": "https://jobsglitch.com/jobs/6b0f4ad47f80881422b46da2",
       "source": "greenhouse"
@@ -2160,7 +2512,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:35:28.000",
-      "last_checked_at": "2026-12-08T08:01:47.128",
+      "last_checked_at": "2026-12-09T03:54:36.597",
       "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
       "job_url": "https://jobsglitch.com/jobs/6b0f413b7f80881422b237ba",
       "source": "greenhouse"
@@ -2187,7 +2539,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:35:16.000",
-      "last_checked_at": "2026-12-08T08:01:47.128",
+      "last_checked_at": "2026-12-09T03:54:36.597",
       "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
       "job_url": "https://jobsglitch.com/jobs/6b0f413c7f80881422b237e1",
       "source": "greenhouse"
@@ -2214,7 +2566,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:16:01.000",
-      "last_checked_at": "2026-12-08T05:03:58.636",
+      "last_checked_at": "2026-12-09T09:49:51.143",
       "apply_url": "https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614",
       "job_url": "https://jobsglitch.com/jobs/6b0f30407f80881422ad489d",
       "source": "greenhouse"
@@ -2241,7 +2593,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:00:27.000",
-      "last_checked_at": "2026-12-08T15:55:17.514",
+      "last_checked_at": "2026-12-09T05:59:53.960",
       "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
       "job_url": "https://jobsglitch.com/jobs/6b0f44377f80881422b2e63b",
       "source": "greenhouse"
@@ -2268,7 +2620,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T18:04:16.000",
-      "last_checked_at": "2026-12-08T14:32:27.806",
+      "last_checked_at": "2026-12-09T03:21:52.337",
       "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
       "job_url": "https://jobsglitch.com/jobs/6b0f11f27f80881422a0f4fd",
       "source": "greenhouse"
@@ -2295,7 +2647,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T16:56:18.173",
-      "last_checked_at": "2026-12-08T08:51:17.207",
+      "last_checked_at": "2026-12-09T16:51:38.572",
       "apply_url": "https://jobs.ashbyhq.com/networkright/0411bbba-ff94-4f2d-b442-7124ca5ff3e6",
       "job_url": "https://jobsglitch.com/jobs/6b0f15917f80881422a31cbd",
       "source": "ashby"
@@ -2322,7 +2674,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T15:42:49.000",
-      "last_checked_at": "2026-12-08T09:43:53.579",
+      "last_checked_at": "2026-12-09T14:00:16.201",
       "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
       "job_url": "https://jobsglitch.com/jobs/6b0f0aa17f808814229de094",
       "source": "greenhouse"
@@ -2349,7 +2701,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T15:10:58.616",
-      "last_checked_at": "2026-12-08T02:08:26.283",
+      "last_checked_at": "2026-12-09T09:09:06.562",
       "apply_url": "https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853",
       "job_url": "https://jobsglitch.com/jobs/6b0f2f4a7f80881422ad0d6c",
       "source": "ashby"
@@ -2378,7 +2730,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T13:19:10.493",
-      "last_checked_at": "2026-12-08T06:53:20.266",
+      "last_checked_at": "2026-12-09T07:59:55.091",
       "apply_url": "https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47",
       "job_url": "https://jobsglitch.com/jobs/6b0ef1907f8088142292eb76",
       "source": "lever"
@@ -2405,7 +2757,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T12:48:51.291",
-      "last_checked_at": "2026-12-08T06:31:40.011",
+      "last_checked_at": "2026-12-09T14:37:57.340",
       "apply_url": "https://impulsespace.pinpointhq.com/en/postings/5d2a522e-a476-4245-b22a-23064642000e",
       "job_url": "https://jobsglitch.com/jobs/6b0ec23403c50d0f5b349f7a",
       "source": "pinpoint"
@@ -2432,7 +2784,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T00:00:00.000",
-      "last_checked_at": "2026-12-07T18:50:50.241",
+      "last_checked_at": "2026-12-09T06:51:09.301",
       "apply_url": "https://kqed.applytojob.com/apply/k27sPfJ9Nb/Visual-Journalism-Intern",
       "job_url": "https://jobsglitch.com/jobs/6b1042f01445b104dff3bf4b",
       "source": "jazzhr"
@@ -2459,7 +2811,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T00:00:00.000",
-      "last_checked_at": "2026-12-08T08:15:51.526",
+      "last_checked_at": "2026-12-09T08:59:39.043",
       "apply_url": "https://beesweetcitrus.applytojob.com/apply/nU0UfYyCdQ/Farm-Management-Intern-2627-Season",
       "job_url": "https://jobsglitch.com/jobs/6b0fc8a01445b104dfcc307a",
       "source": "jazzhr"
@@ -2486,7 +2838,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T00:00:00.000",
-      "last_checked_at": "2026-12-07T22:04:16.503",
+      "last_checked_at": "2026-12-08T22:04:27.840",
       "apply_url": "https://directagents.applytojob.com/apply/sbLtz7vkR3/Business-Consulting-Intern",
       "job_url": "https://jobsglitch.com/jobs/6b10414e1445b104dff34435",
       "source": "jazzhr"
@@ -2513,7 +2865,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T00:00:00.000",
-      "last_checked_at": "2026-12-07T22:04:16.503",
+      "last_checked_at": "2026-12-08T22:04:27.840",
       "apply_url": "https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern",
       "job_url": "https://jobsglitch.com/jobs/6b10414e1445b104dff34438",
       "source": "jazzhr"
@@ -2540,36 +2892,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T00:00:00.000",
-      "last_checked_at": "2026-12-08T06:36:03.305",
+      "last_checked_at": "2026-12-09T06:36:16.191",
       "apply_url": "https://g2ops.applytojob.com/apply/nztarKenmp/IT-Intern",
       "job_url": "https://jobsglitch.com/jobs/6b0f13237f80881422a1b072",
-      "source": "jazzhr"
-    },
-    {
-      "id": "6b10227a1445b104dfe85e03",
-      "company": "Ardmore Roderick",
-      "title": "MEP Design Intern-2612220JCI02",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 52000,
-        "annual_max": 52000,
-        "currency": "USD",
-        "band": "50k-75k",
-        "min": 52000.0,
-        "max": 52000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T00:00:00.000",
-      "last_checked_at": "2026-12-08T06:01:43.455",
-      "apply_url": "https://ardmoreroderick.applytojob.com/apply/UCLcH7OU2d/MEP-Design-Intern2612220JCI02",
-      "job_url": "https://jobsglitch.com/jobs/6b10227a1445b104dfe85e03",
       "source": "jazzhr"
     },
     {
@@ -2621,7 +2946,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T22:47:57.000",
-      "last_checked_at": "2026-12-08T05:14:39.772",
+      "last_checked_at": "2026-12-09T07:09:54.152",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007",
       "job_url": "https://jobsglitch.com/jobs/6b0e29fae612ad60d20c1a44",
       "source": "greenhouse"
@@ -2648,7 +2973,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T22:13:11.000",
-      "last_checked_at": "2026-12-08T05:14:39.772",
+      "last_checked_at": "2026-12-09T07:09:54.152",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
       "job_url": "https://jobsglitch.com/jobs/6b0e29fae612ad60d20c1a40",
       "source": "greenhouse"
@@ -2675,7 +3000,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T22:11:43.991",
-      "last_checked_at": "2026-12-08T05:09:14.001",
+      "last_checked_at": "2026-12-09T09:39:37.357",
       "apply_url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
       "job_url": "https://jobsglitch.com/jobs/6b0e113de612ad60d207137f",
       "source": "ashby"
@@ -2702,7 +3027,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T19:53:24.000",
-      "last_checked_at": "2026-12-08T13:47:19.280",
+      "last_checked_at": "2026-12-09T18:17:46.893",
       "apply_url": "https://job-boards.greenhouse.io/wovencare/jobs/5496826008",
       "job_url": "https://jobsglitch.com/jobs/6b0e20cae612ad60d20a5133",
       "source": "greenhouse"
@@ -2729,7 +3054,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T19:53:21.000",
-      "last_checked_at": "2026-12-08T13:47:19.280",
+      "last_checked_at": "2026-12-09T18:17:46.893",
       "apply_url": "https://job-boards.greenhouse.io/wovencare/jobs/5496815008",
       "job_url": "https://jobsglitch.com/jobs/6b0e20cae612ad60d20a511c",
       "source": "greenhouse"
@@ -2756,145 +3081,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T18:12:45.270",
-      "last_checked_at": "2026-12-08T05:28:14.355",
+      "last_checked_at": "2026-12-09T13:28:39.705",
       "apply_url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
       "job_url": "https://jobsglitch.com/jobs/6b0e0ddee612ad60d2065765",
       "source": "ashby"
-    },
-    {
-      "id": "6b0e1453e612ad60d207bb33",
-      "company": "Stand Insurance",
-      "title": "Applied Science Software Engineering Intern, Summer 2027",
-      "locations": [
-        "San Francisco"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 83200,
-        "annual_max": 104000,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 83200.0,
-        "max": 104000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T18:11:32.400",
-      "last_checked_at": "2026-12-08T15:21:51.287",
-      "apply_url": "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58",
-      "job_url": "https://jobsglitch.com/jobs/6b0e1453e612ad60d207bb33",
-      "source": "ashby"
-    },
-    {
-      "id": "6b0dd3ac54596e22c76e1e6b",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
-      "locations": [
-        "Mountain View, CA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 176800,
-        "annual_max": 176800,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 176800.0,
-        "max": 176800.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T18:04:33.000",
-      "last_checked_at": "2026-12-08T01:34:08.370",
-      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
-      "job_url": "https://jobsglitch.com/jobs/6b0dd3ac54596e22c76e1e6b",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0dd3ac54596e22c76e1e6a",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
-      "locations": [
-        "Mountain View, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 176800,
-        "annual_max": 176800,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 176800.0,
-        "max": 176800.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T17:57:27.000",
-      "last_checked_at": "2026-12-08T01:34:08.370",
-      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
-      "job_url": "https://jobsglitch.com/jobs/6b0dd3ac54596e22c76e1e6a",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0e1223e612ad60d2074ad9",
-      "company": "Blacksmith",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "New York City"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 166400,
-        "annual_max": 166400,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 166400.0,
-        "max": 166400.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T17:30:18.328",
-      "last_checked_at": "2026-12-08T09:43:09.176",
-      "apply_url": "https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374",
-      "job_url": "https://jobsglitch.com/jobs/6b0e1223e612ad60d2074ad9",
-      "source": "ashby"
-    },
-    {
-      "id": "6b0da52cd0b87d811e01c689",
-      "company": "Datadog",
-      "title": "Research Science Intern (PhD)",
-      "locations": [
-        "New York, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 110000,
-        "annual_max": 135000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 110000.0,
-        "max": 135000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-30T15:23:01.000",
-      "last_checked_at": "2026-12-08T15:05:33.533",
-      "apply_url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
-      "job_url": "https://jobsglitch.com/jobs/6b0da52cd0b87d811e01c689",
-      "source": "greenhouse"
     },
     {
       "id": "6b0da060d0b87d811e009e05",
@@ -2918,7 +3108,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T15:02:06.776",
-      "last_checked_at": "2026-12-08T12:45:56.646",
+      "last_checked_at": "2026-12-09T04:46:08.244",
       "apply_url": "https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97",
       "job_url": "https://jobsglitch.com/jobs/6b0da060d0b87d811e009e05",
       "source": "ashby"
@@ -2972,7 +3162,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-08T02:43:12.509",
+      "last_checked_at": "2026-12-09T16:50:24.924",
       "apply_url": "https://spacedynamicslaboratory.applytojob.com/apply/oYxUdB2ySn/EntryLevel-RD-Scientist",
       "job_url": "https://jobsglitch.com/jobs/6b0f0e627f808814229f85af",
       "source": "jazzhr"
@@ -2999,7 +3189,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-08T09:35:24.001",
+      "last_checked_at": "2026-12-09T00:35:32.604",
       "apply_url": "https://funeraldirectorslifeinsurancecompany.applytojob.com/apply/Ln87bnrS77/Digital-Marketing-Specialist-Entry-Level-Website-Designer",
       "job_url": "https://jobsglitch.com/jobs/6b0f07027f808814229c4514",
       "source": "jazzhr"
@@ -3026,7 +3216,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T06:46:20.025",
-      "last_checked_at": "2026-12-08T05:09:37.731",
+      "last_checked_at": "2026-12-09T19:18:19.651",
       "apply_url": "https://jobs.aligntech.com/en/postings/e53e7cc7-533c-4eeb-bafc-27fa46d790e2",
       "job_url": "https://jobsglitch.com/jobs/6b09273c26fa9ee04b195c2f",
       "source": "pinpoint"
@@ -3053,7 +3243,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T22:23:41.524",
-      "last_checked_at": "2026-12-08T03:21:07.741",
+      "last_checked_at": "2026-12-09T11:42:52.422",
       "apply_url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286",
       "job_url": "https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a236",
       "source": "ashby"
@@ -3082,7 +3272,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T21:58:04.885",
-      "last_checked_at": "2026-12-08T15:53:34.416",
+      "last_checked_at": "2026-12-09T04:53:49.175",
       "apply_url": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
       "job_url": "https://jobsglitch.com/jobs/6b078c748ad6e6ea71cf65bf",
       "source": "ashby"
@@ -3109,7 +3299,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T21:01:49.176",
-      "last_checked_at": "2026-12-08T16:29:37.773",
+      "last_checked_at": "2026-12-09T05:30:04.810",
       "apply_url": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a",
       "job_url": "https://jobsglitch.com/jobs/6b10c7e110738c20900c773a",
       "source": "lever"
@@ -3136,37 +3326,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T19:23:05.113",
-      "last_checked_at": "2026-12-08T00:14:26.777",
+      "last_checked_at": "2026-12-09T12:15:09.855",
       "apply_url": "https://jobs.lever.co/BestEgg/553c146f-2954-40aa-aabe-c8c8befe90d0",
       "job_url": "https://jobsglitch.com/jobs/6b076bdf8ad6e6ea71c8015e",
       "source": "lever"
-    },
-    {
-      "id": "6b0756428ad6e6ea71c3e585",
-      "company": "Samsung Research America Internship",
-      "title": "2027 Summer Intern, 6G Cellular Standardization",
-      "locations": [
-        "6105 Tennyson Pkwy, Suite 300, Plano TX 75024"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 91520,
-        "annual_max": 122720,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 91520.0,
-        "max": 122720.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-25T17:30:13.000",
-      "last_checked_at": "2026-12-08T17:02:16.346",
-      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8960746002",
-      "job_url": "https://jobsglitch.com/jobs/6b0756428ad6e6ea71c3e585",
-      "source": "greenhouse"
     },
     {
       "id": "6b073a5f8ad6e6ea71bfc6b5",
@@ -3190,7 +3353,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T16:14:13.490",
-      "last_checked_at": "2026-12-08T16:10:25.535",
+      "last_checked_at": "2026-12-09T07:18:13.394",
       "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915",
       "job_url": "https://jobsglitch.com/jobs/6b073a5f8ad6e6ea71bfc6b5",
       "source": "ashby"
@@ -3217,7 +3380,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T16:08:23.606",
-      "last_checked_at": "2026-12-08T16:10:25.535",
+      "last_checked_at": "2026-12-09T07:18:13.394",
       "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3",
       "job_url": "https://jobsglitch.com/jobs/6b073a5f8ad6e6ea71bfc6b4",
       "source": "ashby"
@@ -3244,7 +3407,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T07:56:05.200",
-      "last_checked_at": "2026-12-08T05:52:52.536",
+      "last_checked_at": "2026-12-09T13:10:58.218",
       "apply_url": "https://trilongroup.pinpointhq.com/en/postings/1fcbf3d5-d5da-4c4f-9b5d-741338c44b3a",
       "job_url": "https://jobsglitch.com/jobs/6b069497b9a4655bbcd4c540",
       "source": "pinpoint"
@@ -3271,7 +3434,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T07:54:34.868",
-      "last_checked_at": "2026-12-08T06:31:40.011",
+      "last_checked_at": "2026-12-09T14:37:57.340",
       "apply_url": "https://impulsespace.pinpointhq.com/en/postings/1f5c4103-b81e-4564-a40d-97b86263169c",
       "job_url": "https://jobsglitch.com/jobs/6b06943bb9a4655bbcd4a71f",
       "source": "pinpoint"
@@ -3298,7 +3461,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T00:00:00.000",
-      "last_checked_at": "2026-12-08T02:43:12.509",
+      "last_checked_at": "2026-12-09T16:50:24.924",
       "apply_url": "https://spacedynamicslaboratory.applytojob.com/apply/7QSiMLXt98/EntryLevel-Electrical-Engineer",
       "job_url": "https://jobsglitch.com/jobs/6b0a7e636f60316104117c7c",
       "source": "jazzhr"
@@ -3325,7 +3488,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T20:50:47.060",
-      "last_checked_at": "2026-12-08T16:10:25.535",
+      "last_checked_at": "2026-12-09T07:18:13.394",
       "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d",
       "job_url": "https://jobsglitch.com/jobs/6b060bc9e1f561eb4b1cf200",
       "source": "ashby"
@@ -3352,7 +3515,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T20:43:58.099",
-      "last_checked_at": "2026-12-08T16:10:25.535",
+      "last_checked_at": "2026-12-09T07:18:13.394",
       "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627",
       "job_url": "https://jobsglitch.com/jobs/6b060bc9e1f561eb4b1cf1f9",
       "source": "ashby"
@@ -3381,7 +3544,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T19:49:19.658",
-      "last_checked_at": "2026-12-08T02:39:28.274",
+      "last_checked_at": "2026-12-09T07:10:05.174",
       "apply_url": "https://jobs.lever.co/ppfa/8878c5a0-efe3-49ec-a4f6-25587d1ca0d9",
       "job_url": "https://jobsglitch.com/jobs/6b061ff3e1f561eb4b2262a9",
       "source": "lever"
@@ -3410,7 +3573,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T19:46:25.197",
-      "last_checked_at": "2026-12-08T02:39:28.274",
+      "last_checked_at": "2026-12-09T07:10:05.174",
       "apply_url": "https://jobs.lever.co/ppfa/12c886ad-3766-44b6-a0c8-5223b5f2df36",
       "job_url": "https://jobsglitch.com/jobs/6b061ff3e1f561eb4b2262b2",
       "source": "lever"
@@ -3437,7 +3600,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T16:27:16.199",
-      "last_checked_at": "2026-12-08T09:18:00.419",
+      "last_checked_at": "2026-12-09T01:18:10.043",
       "apply_url": "https://jobs.lever.co/anybotics/d5b4a438-2d8f-4964-8adf-21bd697f5338",
       "job_url": "https://jobsglitch.com/jobs/6b061fc0e1f561eb4b2253cb",
       "source": "lever"
@@ -3464,7 +3627,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T02:57:40.269",
-      "last_checked_at": "2026-12-08T07:14:39.313",
+      "last_checked_at": "2026-12-09T16:07:58.453",
       "apply_url": "https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a",
       "job_url": "https://jobsglitch.com/jobs/6b05026c69b03041db940471",
       "source": "lever"
@@ -3491,7 +3654,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T02:28:49.000",
-      "last_checked_at": "2026-12-08T05:03:58.636",
+      "last_checked_at": "2026-12-09T09:49:51.143",
       "apply_url": "https://careers.formlabs.com/job/8413030/apply/?gh_jid=8413030",
       "job_url": "https://jobsglitch.com/jobs/6b050bf969b03041db95658c",
       "source": "greenhouse"
@@ -3518,7 +3681,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T00:12:07.082",
-      "last_checked_at": "2026-12-08T03:21:07.741",
+      "last_checked_at": "2026-12-09T11:42:52.422",
       "apply_url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33",
       "job_url": "https://jobsglitch.com/jobs/6b0941a926fa9ee04b21a153",
       "source": "ashby"
@@ -3545,7 +3708,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T00:06:06.915",
-      "last_checked_at": "2026-12-08T09:50:02.484",
+      "last_checked_at": "2026-12-09T14:20:34.857",
       "apply_url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293",
       "job_url": "https://jobsglitch.com/jobs/6b06260ae1f561eb4b244bca",
       "source": "ashby"
@@ -3572,7 +3735,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T00:00:26.095",
-      "last_checked_at": "2026-12-08T09:50:02.484",
+      "last_checked_at": "2026-12-09T14:20:34.857",
       "apply_url": "https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7",
       "job_url": "https://jobsglitch.com/jobs/6b06260ae1f561eb4b244bc9",
       "source": "ashby"
@@ -3599,7 +3762,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T00:00:00.000",
-      "last_checked_at": "2026-12-07T18:42:40.029",
+      "last_checked_at": "2026-12-08T18:42:46.015",
       "apply_url": "https://taptapnetworks.applytojob.com/apply/i7SWICv0u8/AI-Automation-Engineer-entry-Level",
       "job_url": "https://jobsglitch.com/jobs/6b092e9326fa9ee04b1baa3d",
       "source": "jazzhr"
@@ -3626,7 +3789,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T23:54:00.924",
-      "last_checked_at": "2026-12-08T09:50:02.484",
+      "last_checked_at": "2026-12-09T14:20:34.857",
       "apply_url": "https://jobs.ashbyhq.com/illumio/579db2b8-a67c-487c-827e-af88c8bceba8",
       "job_url": "https://jobsglitch.com/jobs/6b06260ae1f561eb4b244bc4",
       "source": "ashby"
@@ -3653,7 +3816,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T23:45:27.163",
-      "last_checked_at": "2026-12-08T09:50:02.484",
+      "last_checked_at": "2026-12-09T14:20:34.857",
       "apply_url": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af",
       "job_url": "https://jobsglitch.com/jobs/6b06260ae1f561eb4b244bb6",
       "source": "ashby"
@@ -3680,7 +3843,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T21:13:49.519",
-      "last_checked_at": "2026-12-07T22:37:27.365",
+      "last_checked_at": "2026-12-09T08:43:17.387",
       "apply_url": "https://trinidadbenham.pinpointhq.com/en/postings/ad797849-e0b7-402a-b3d5-816383ffcfe0",
       "job_url": "https://jobsglitch.com/jobs/6b04ac8d535f54e954bafd9a",
       "source": "pinpoint"
@@ -3707,7 +3870,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T18:15:47.067",
-      "last_checked_at": "2026-12-08T16:12:44.793",
+      "last_checked_at": "2026-12-09T04:42:57.974",
       "apply_url": "https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b",
       "job_url": "https://jobsglitch.com/jobs/6b0627c1e1f561eb4b24bce9",
       "source": "ashby"
@@ -3734,7 +3897,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T17:19:19.682",
-      "last_checked_at": "2026-12-08T11:18:44.660",
+      "last_checked_at": "2026-12-09T19:19:14.026",
       "apply_url": "https://jobs.lever.co/harrisonst/270f8c23-2116-4be7-87d2-1c5d16be42e7",
       "job_url": "https://jobsglitch.com/jobs/6b04cc41535f54e954c237b1",
       "source": "lever"
@@ -3761,7 +3924,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T14:31:51.957",
-      "last_checked_at": "2026-12-08T06:20:50.278",
+      "last_checked_at": "2026-12-09T08:33:46.246",
       "apply_url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
       "job_url": "https://jobsglitch.com/jobs/6b049776535f54e954b71971",
       "source": "ashby"
@@ -3788,7 +3951,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T05:47:51.426",
-      "last_checked_at": "2026-12-08T03:43:18.680",
+      "last_checked_at": "2026-12-09T11:43:39.032",
       "apply_url": "https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7",
       "job_url": "https://jobsglitch.com/jobs/6b045aac992725a58fa7a057",
       "source": "ashby"
@@ -3815,37 +3978,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T05:46:44.012",
-      "last_checked_at": "2026-12-08T03:43:18.680",
+      "last_checked_at": "2026-12-09T11:43:39.032",
       "apply_url": "https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741",
       "job_url": "https://jobsglitch.com/jobs/6b045aac992725a58fa7a061",
       "source": "ashby"
-    },
-    {
-      "id": "6b0691c7b9a4655bbcd3e5cc",
-      "company": "Toshiba America Electronic Components, Inc",
-      "title": "5058 Firmware Engineer Intern",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 108160,
-        "annual_max": 114400,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 108160.0,
-        "max": 114400.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-23T00:00:00.000",
-      "last_checked_at": "2026-12-08T14:59:24.268",
-      "apply_url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
-      "job_url": "https://jobsglitch.com/jobs/6b0691c7b9a4655bbcd3e5cc",
-      "source": "jazzhr"
     },
     {
       "id": "6b0b753b4842c5ef6459a8fb",
@@ -3874,7 +4010,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T00:00:00.000",
-      "last_checked_at": "2026-12-08T11:34:38.965",
+      "last_checked_at": "2026-12-09T02:35:22.778",
       "apply_url": "https://larsondesigngroup.applytojob.com/apply/u7KdKpcpAm/Summer-Intern-Bridge-Design",
       "job_url": "https://jobsglitch.com/jobs/6b0b753b4842c5ef6459a8fb",
       "source": "jazzhr"
@@ -3906,7 +4042,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T00:00:00.000",
-      "last_checked_at": "2026-12-08T11:34:38.965",
+      "last_checked_at": "2026-12-09T02:35:22.778",
       "apply_url": "https://larsondesigngroup.applytojob.com/apply/8xS3ORRfWO/Summer-Intern-Highway-Engineering",
       "job_url": "https://jobsglitch.com/jobs/6b0b753b4842c5ef6459a911",
       "source": "jazzhr"
@@ -3933,118 +4069,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T00:00:00.000",
-      "last_checked_at": "2026-12-08T06:10:38.459",
+      "last_checked_at": "2026-12-08T21:10:53.200",
       "apply_url": "https://rittal.applytojob.com/apply/QIDxvZfaEd/HR-Talent-Management-Intern",
       "job_url": "https://jobsglitch.com/jobs/6b0682f6b9a4655bbcced1c4",
       "source": "jazzhr"
     },
     {
-      "id": "6b00eb1bc626fc9d72b3d5d3",
-      "company": "Commonwealth Fusion Systems",
-      "title": "Intern - Electrical Engineer, RF Heating Systems - Spring 2027",
+      "id": "6b0691c7b9a4655bbcd3e5cc",
+      "company": "Toshiba America Electronic Components, Inc",
+      "title": "5058 Firmware Engineer Intern",
       "locations": [
-        "Devens, MA"
+        "San Jose, CA"
       ],
       "countries": [
         "United States"
       ],
-      "remote_friendly": false,
+      "remote_friendly": null,
       "salary": {
-        "annual_min": 52000,
-        "annual_max": 79040,
+        "annual_min": 108160,
+        "annual_max": 114400,
         "currency": "USD",
-        "band": "50k-75k",
-        "min": 52000.0,
-        "max": 79040.0,
+        "band": "100k-150k",
+        "min": 108160.0,
+        "max": 114400.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-11-20T22:49:20.422",
-      "last_checked_at": "2026-12-08T16:22:41.294",
-      "apply_url": "https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0",
-      "job_url": "https://jobsglitch.com/jobs/6b00eb1bc626fc9d72b3d5d3",
-      "source": "lever"
-    },
-    {
-      "id": "6b00eb1bc626fc9d72b3d5d1",
-      "company": "Commonwealth Fusion Systems",
-      "title": "Intern - Electrical Engineer - Spring 2027",
-      "locations": [
-        "Devens, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 52000,
-        "annual_max": 79040,
-        "currency": "USD",
-        "band": "50k-75k",
-        "min": 52000.0,
-        "max": 79040.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-20T22:40:27.894",
-      "last_checked_at": "2026-12-08T16:22:41.294",
-      "apply_url": "https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747",
-      "job_url": "https://jobsglitch.com/jobs/6b00eb1bc626fc9d72b3d5d1",
-      "source": "lever"
-    },
-    {
-      "id": "6b0700d6af399ddda2e6e7f6",
-      "company": "TKDA",
-      "title": "2027 Summer Intern - Structural Engineering, Rail",
-      "locations": [
-        "Bloomington, Minnesota"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 41600,
-        "annual_max": 49920,
-        "currency": "USD",
-        "band": "30k-50k",
-        "min": 41600.0,
-        "max": 49920.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-20T17:33:11.160",
-      "last_checked_at": "2026-12-08T09:15:26.912",
-      "apply_url": "https://jobs.lever.co/tkda/f5335a91-b3ff-4aef-ae2d-ce5ea0c2e8af",
-      "job_url": "https://jobsglitch.com/jobs/6b0700d6af399ddda2e6e7f6",
-      "source": "lever"
-    },
-    {
-      "id": "6b00a61f2253388919f4cd8b",
-      "company": "B.F. Saul Company",
-      "title": "Intern, Thematic Equities Research (Summer of 2027)",
-      "locations": [
-        "Bethesda, Maryland"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 62400,
-        "annual_max": 62400,
-        "currency": "USD",
-        "band": "50k-75k",
-        "min": 62400.0,
-        "max": 62400.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-20T17:21:01.118",
-      "last_checked_at": "2026-12-08T06:44:19.130",
-      "apply_url": "https://jobs.lever.co/bfsaul/ba71b8a2-95de-4176-b3d7-a9b9d72db230",
-      "job_url": "https://jobsglitch.com/jobs/6b00a61f2253388919f4cd8b",
-      "source": "lever"
+      "posted_at": "2026-11-23T00:00:00.000",
+      "last_checked_at": "2026-12-09T09:56:10.194",
+      "apply_url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
+      "job_url": "https://jobsglitch.com/jobs/6b0691c7b9a4655bbcd3e5cc",
+      "source": "jazzhr"
     },
     {
       "id": "6b0efe157f80881422989603",
@@ -4123,7 +4178,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T23:30:43.000",
-      "last_checked_at": "2026-12-08T11:56:26.878",
+      "last_checked_at": "2026-12-09T15:03:12.506",
       "apply_url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
       "job_url": "https://jobsglitch.com/jobs/6afbb32a60e7e1f8763571ce",
       "source": "greenhouse"
@@ -4205,7 +4260,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-09T03:26:14.930",
-      "last_checked_at": "2026-12-08T04:18:13.804",
+      "last_checked_at": "2026-12-08T19:18:31.431",
       "apply_url": "https://jobs.gem.com/nominal/am9icG9zdDq-S-CZabzn1Br_Eg1-thRF",
       "job_url": "https://jobsglitch.com/jobs/6b0aad02dffe4ca81c01d142",
       "source": "gem"
@@ -4232,7 +4287,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-07T16:43:59.034",
-      "last_checked_at": "2026-12-08T03:57:38.629",
+      "last_checked_at": "2026-12-09T11:57:59.135",
       "apply_url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1",
       "job_url": "https://jobsglitch.com/jobs/6b09a40b338217d7eaba24a9",
       "source": "ashby"
@@ -4452,7 +4507,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-10-07T19:54:21.916",
-      "last_checked_at": "2026-12-08T09:57:39.484",
+      "last_checked_at": "2026-12-09T17:58:15.489",
       "apply_url": "https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e",
       "job_url": "https://jobsglitch.com/jobs/6b0e7d7202b6faef74462c18",
       "source": "ashby"
@@ -4481,7 +4536,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-09-29T12:03:02.966",
-      "last_checked_at": "2026-12-08T08:36:57.034",
+      "last_checked_at": "2026-12-09T16:37:18.117",
       "apply_url": "https://jobs.ashbyhq.com/generalintuition-medal/69448319-5261-4828-a5c2-af35dc8c42b0",
       "job_url": "https://jobsglitch.com/jobs/6b0e76c802b6faef7444278e",
       "source": "ashby"
@@ -4508,90 +4563,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-09-22T16:54:15.000",
-      "last_checked_at": "2026-12-08T14:13:12.754",
+      "last_checked_at": "2026-12-09T03:51:12.402",
       "apply_url": "https://job-boards.greenhouse.io/machindustries/jobs/4413291009",
       "job_url": "https://jobsglitch.com/jobs/6b17560be47e65238a5cc0fd",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b17560ce47e65238a5cc125",
-      "company": "Mach Industries",
-      "title": "May 2027 New Graduate Engineer, Propulsion",
-      "locations": [
-        "San Luis Obispo, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 115000,
-        "annual_max": 130000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 115000.0,
-        "max": 130000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-09-10T17:36:33.000",
-      "last_checked_at": "2026-12-08T14:13:12.754",
-      "apply_url": "https://job-boards.greenhouse.io/machindustries/jobs/4402180009",
-      "job_url": "https://jobsglitch.com/jobs/6b17560ce47e65238a5cc125",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b17560ce47e65238a5cc121",
-      "company": "Mach Industries",
-      "title": "May 2027 New Graduate Engineer, Flight Test & Ops",
-      "locations": [
-        "Huntington Beach, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 105000,
-        "annual_max": 110000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 105000.0,
-        "max": 110000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-09-10T17:12:02.000",
-      "last_checked_at": "2026-12-08T14:13:12.754",
-      "apply_url": "https://job-boards.greenhouse.io/machindustries/jobs/4402099009",
-      "job_url": "https://jobsglitch.com/jobs/6b17560ce47e65238a5cc121",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b17560ce47e65238a5cc126",
-      "company": "Mach Industries",
-      "title": "May 2027 New Graduate Engineer, Vehicle Performance",
-      "locations": [
-        "Huntington Beach, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 115000,
-        "annual_max": 130000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 115000.0,
-        "max": 130000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-09-10T16:57:20.000",
-      "last_checked_at": "2026-12-08T14:13:12.754",
-      "apply_url": "https://job-boards.greenhouse.io/machindustries/jobs/4402058009",
-      "job_url": "https://jobsglitch.com/jobs/6b17560ce47e65238a5cc126",
       "source": "greenhouse"
     }
   ]
