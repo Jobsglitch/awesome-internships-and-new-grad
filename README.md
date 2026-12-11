@@ -1,3 +1,5 @@
+**This list has moved.** New grad, entry-level and internship tech jobs in the US now live at [Jobsglitch/new-grad-tech-jobs-usa](https://github.com/Jobsglitch/new-grad-tech-jobs-usa), rebuilt every hour from employers' own hiring systems. This repository is archived.
+
 # Awesome internships and new-grad jobs with posted pay
 
 Internships, co-ops and new-grad roles in software, data, AI, product, design, finance and engineering where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.
